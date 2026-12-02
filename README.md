@@ -52,7 +52,7 @@ A production-style PySpark ETL pipeline over Zillow ZORI rental data. Window fun
 
 ---
 
-### Open source
+### Open source (https://github.com/jsaraf)
 
 At Hitachi Vantara I got 20+ PRs merged across 5 **Pentaho** repos. They covered plugin stability, chart-type features, and accessibility work in the Analyzer web UI (keyboard navigation, focus management).
 
