@@ -34,7 +34,7 @@ Before that I was a **Software Development Engineer at Hitachi Vantara**. I owne
 
 The first three have live demos you can click around in.
 
-⚙️ **[Real-Time Agentic Data Platform](https://github.com/jairajsaraf/realtime-agentic-data-platform)** · [demo](https://jairajsaraf-rtdp-demo.hf.space/)
+⚙️ **[Real-Time Agentic Data Platform](https://github.com/jairajsaraf/realtime-agentic-data-platform)** · [demo](https://rtdp-aviation.vercel.app/)
 A catalog-backed Apache Iceberg lakehouse (pyiceberg + DuckDB over S3 or LocalStack) with schema and partition evolution, snapshot time travel, and Pandera data-quality gates on scheduled micro-batch ingestion. A read-only FastAPI layer serves it. On top of that, a human-in-the-loop agent answers data questions by calling the API as OpenAPI-derived tools; it has caps on turns and tool calls, and its answers cite the snapshot they came from. CI on GitHub Actions runs the agent against a scripted fake LLM, so the tests are deterministic, and it reports coverage.
 `Apache Iceberg · pyiceberg · DuckDB · FastAPI · Pandera · Docker · GitHub Actions`
 
